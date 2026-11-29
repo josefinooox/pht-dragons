@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-26T23:57:37.457Z",
+  "fetchedAt": "2026-11-29T12:16:16.814Z",
   "ourTeamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
   "competition": {
     "id": "C7C0BB15-5D29-415D-851E-5D777C6CC621",
@@ -21,7 +21,7 @@
   },
   "counts": {
     "teams": 19,
-    "games": 273,
+    "games": 272,
     "standings": 19
   }
 }
