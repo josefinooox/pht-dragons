@@ -1,4 +1,16 @@
 {
+  "F62A0252-98CA-11F1-8BDF-EF2495D048F3": {
+    "key": "67fb3691f8e1a65e",
+    "model": "claude-code",
+    "generatedAt": "2026-12-01T06:15:32.600Z",
+    "summary": "S HC Rekreanti Praha jsme vyhráli 4:1 a otočili zápas z 0:1. Po první třetině jsme prohrávali, ve zbytku utkání jsme dali čtyři góly a na střely vyhráli 33:17. Za zmínku stojí Martin Vrbka, který přihrál na dva góly.",
+    "narrative": [
+      "Do zápasu v SPM Aréně jsme nevstoupili ideálně. V 10. minutě po vyloučení Martina Vrbky vyšel soupeř z přesilovky do vedení, když se prosadil Václav Procházka. Do první pauzy jsme tak prohrávali 0:1.",
+      "Ve druhé třetině se to otočilo. V 18. minutě vyrovnal Michal Lázňovský po přihrávce Martina Vrbky. Ve 30. minutě poslal Tomáš Pražan naše kluky do vedení 2:1, na gól mu přihrál Martin Znamenáček. Druhá třetina tak skončila 2:0 pro nás.",
+      "Třetí třetinu jsme dohrát dokázali. Ve 35. minutě zvýšil na 3:1 David Štros, opět po přihrávce Martina Vrbky. O tři minuty později uzavřel skóre Robert Komarovský na 4:1 po přihrávce Michala Lázňovského. Soupeř už se k vyrovnání nepřiblížil.",
+      "Čísla výsledek potvrzují: na střely jsme vyhráli 33:17 a ve vhazování 20:13. Hodně se vylučovalo, my jsme šli do trestné lavice pětkrát, soupeř čtyřikrát. Hvězdou zápasu za nás byl vyhlášen David Štros, za soupeře Václav Procházka."
+    ]
+  },
   "F62A7774-98CA-11F1-8BDF-EF2495D048F3": {
     "key": "9628f21f1271a13e",
     "model": "claude-code",
@@ -229,6 +241,17 @@
       "V týdnu padlo celkem 88 gólů v 11 zápasech. Největší výhra byla jasná: HC Taste smetl Měchenice Caesars 11:0. Hodně gólů bylo i v zápase HC Raptors s HC Prague Wolves B, který skončil 7:6 pro Raptors. Raptors si pak připsali další výhru, 5:2 nad HC Strašáci, a z 5. místa se posunuli na 2.",
       "Překvapení nechyběla. HC Car-Back, tehdy 8. v tabulce, porazil 4. HC Ducks Stars 6:4. Gaston Seals, který byl před týdnem desátý, vyhrál 5:2 nad druhými HC Gladiators. Ti si tím pohoršili ze 2. na 4. místo a Winter Foxes z 3. na 5. Lídrem zůstává Golden Bears s 28 body po 15 zápasech, i když v týdnu padli 1:4 s HC Ducks Stars a pak vyhráli 4:1 nad HC Prague Wolves B.",
       "A my? Ve čtvrtek jsme doma porazili Projektový ústav 5:2, což nás z 7. místa posunulo na 6. s 14 body. Soupeř pak v neděli vyhrál 7:2 nad HC Alligators."
+    ]
+  },
+  "round:2026-11-30": {
+    "key": "d9f4974ef300f02f",
+    "model": "claude-code",
+    "generatedAt": "2026-12-01T06:15:32.600Z",
+    "summary": "Týden teprve začal a my jsme v něm zatím odehráli jediný zápas, výhru 4:1 nad HC Rekreanti Praha. Ve skupině KLASIK zatím nic jiného nepadlo, takže tabulka se nehnula. Vede dál Golden Bears s 28 body.",
+    "narrative": [
+      "Týden od 30. listopadu do 6. prosince se zatím rozjíždí pomalu. V celé skupině se odehrál jediný zápas, a ten byl náš. PHT Dragons porazili HC Rekreanti Praha 4:1, padlo v něm pět gólů a je to zároveň nejvyšší výhra týdne.",
+      "Šlo o výhru očekávanou podle tabulky: my jsme před zápasem byli šestí, soupeř šestnáctý. Žádné překvapení tedy nebylo a v pořadí se kvůli tomu nikdo výrazně neposunul.",
+      "Na čele zůstávají Golden Bears s 28 body z 15 zápasů. My jsme šestí se 16 body ze 17 týmů skupiny. Zbytek týdne teprve přijde, tak uvidíme, kdo se pohne."
     ]
   }
 }
