@@ -2806,13 +2806,26 @@
     "date": "2026-12-02",
     "time": "19:45",
     "start": "2026-12-02T19:45:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
     "awayTeamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 0,
+    "awayGoals": 16,
     "venue": "ICEARENA Kateřinky",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
+        "number": 16,
+        "firstName": "Tomáš",
+        "lastName": "Kriesman"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "number": 89,
+        "firstName": "Petr",
+        "lastName": "Janouškovec"
+      }
+    ]
   },
   {
     "gameId": "F630B900-98CA-11F1-8BDF-EF2495D048F3",
@@ -2821,13 +2834,26 @@
     "date": "2026-12-02",
     "time": "21:45",
     "start": "2026-12-02T21:45:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
     "awayTeamId": "7B35DB20-5849-11F1-9FC5-B7618A8B7F6A",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 7,
+    "awayGoals": 3,
     "venue": "ICERINK (Yellow)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
+        "number": 19,
+        "firstName": "Petr",
+        "lastName": "Hruška"
+      },
+      {
+        "teamId": "7B35DB20-5849-11F1-9FC5-B7618A8B7F6A",
+        "number": 75,
+        "firstName": "Samuel",
+        "lastName": "Kučera"
+      }
+    ]
   },
   {
     "gameId": "F6296601-98CA-11F1-8BDF-EF2495D048F3",
