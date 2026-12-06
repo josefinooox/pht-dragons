@@ -2862,13 +2862,26 @@
     "date": "2026-12-06",
     "time": "15:45",
     "start": "2026-12-06T15:45:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1F80FDBA-3DC1-4F77-87D7-905ADD68B1A3",
     "awayTeamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 6,
+    "awayGoals": 2,
     "venue": "ICERINK (Yellow)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "1F80FDBA-3DC1-4F77-87D7-905ADD68B1A3",
+        "number": 42,
+        "firstName": "Jakub",
+        "lastName": "Čížek"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "number": 9,
+        "firstName": "Michal",
+        "lastName": "Křenek"
+      }
+    ]
   },
   {
     "gameId": "F62F0B59-98CA-11F1-8BDF-EF2495D048F3",
@@ -2877,13 +2890,26 @@
     "date": "2026-12-06",
     "time": "15:45",
     "start": "2026-12-06T15:45:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "053398E3-FF69-470F-87F2-7D570FF36820",
     "awayTeamId": "7CD9D71C-D10A-43F2-A94B-E8E7ACCFD8F2",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 5,
+    "awayGoals": 5,
     "venue": "ICEARENA Kateřinky",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "number": 96,
+        "firstName": "Jakub",
+        "lastName": "Hora"
+      },
+      {
+        "teamId": "7CD9D71C-D10A-43F2-A94B-E8E7ACCFD8F2",
+        "number": 88,
+        "firstName": "Sami",
+        "lastName": "Virtanen"
+      }
+    ]
   },
   {
     "gameId": "F6312E36-98CA-11F1-8BDF-EF2495D048F3",
@@ -2892,11 +2918,11 @@
     "date": "2026-12-06",
     "time": "17:15",
     "start": "2026-12-06T17:15:00+01:00",
-    "status": "scheduled",
+    "status": "running",
     "homeTeamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
     "awayTeamId": "9072AFD0-F46B-4655-9A19-11658F2A390B",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 0,
+    "awayGoals": 1,
     "venue": "ICERINK (Yellow)",
     "stars": []
   },

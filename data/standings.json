@@ -73,6 +73,18 @@
   },
   {
     "rank": 7,
+    "teamId": "1F80FDBA-3DC1-4F77-87D7-905ADD68B1A3",
+    "played": 12,
+    "wins": 6,
+    "draws": 2,
+    "losses": 4,
+    "points": 14,
+    "goalsFor": 56,
+    "goalsAgainst": 35,
+    "penaltyMinutes": 77.5
+  },
+  {
+    "rank": 8,
     "teamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
     "played": 14,
     "wins": 5,
@@ -82,18 +94,6 @@
     "goalsFor": 58,
     "goalsAgainst": 46,
     "penaltyMinutes": 57.75
-  },
-  {
-    "rank": 8,
-    "teamId": "1F80FDBA-3DC1-4F77-87D7-905ADD68B1A3",
-    "played": 11,
-    "wins": 5,
-    "draws": 2,
-    "losses": 4,
-    "points": 12,
-    "goalsFor": 50,
-    "goalsAgainst": 33,
-    "penaltyMinutes": 49
   },
   {
     "rank": 9,
@@ -121,39 +121,39 @@
   },
   {
     "rank": 11,
-    "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+    "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
     "played": 11,
-    "wins": 4,
-    "draws": 1,
-    "losses": 6,
+    "wins": 3,
+    "draws": 3,
+    "losses": 5,
     "points": 9,
-    "goalsFor": 52,
-    "goalsAgainst": 67,
-    "penaltyMinutes": 57
+    "goalsFor": 35,
+    "goalsAgainst": 37,
+    "penaltyMinutes": 58.25
   },
   {
     "rank": 12,
-    "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
-    "played": 10,
+    "teamId": "7CD9D71C-D10A-43F2-A94B-E8E7ACCFD8F2",
+    "played": 13,
     "wins": 3,
-    "draws": 2,
-    "losses": 5,
-    "points": 8,
-    "goalsFor": 30,
-    "goalsAgainst": 32,
-    "penaltyMinutes": 56.5
+    "draws": 3,
+    "losses": 7,
+    "points": 9,
+    "goalsFor": 50,
+    "goalsAgainst": 64,
+    "penaltyMinutes": 33.25
   },
   {
     "rank": 13,
-    "teamId": "7CD9D71C-D10A-43F2-A94B-E8E7ACCFD8F2",
+    "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
     "played": 12,
-    "wins": 3,
-    "draws": 2,
+    "wins": 4,
+    "draws": 1,
     "losses": 7,
-    "points": 8,
-    "goalsFor": 45,
-    "goalsAgainst": 59,
-    "penaltyMinutes": 29.75
+    "points": 9,
+    "goalsFor": 54,
+    "goalsAgainst": 73,
+    "penaltyMinutes": 87
   },
   {
     "rank": 14,
