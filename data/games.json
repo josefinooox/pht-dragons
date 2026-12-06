@@ -2918,13 +2918,26 @@
     "date": "2026-12-06",
     "time": "17:15",
     "start": "2026-12-06T17:15:00+01:00",
-    "status": "running",
+    "status": "finished",
     "homeTeamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
     "awayTeamId": "9072AFD0-F46B-4655-9A19-11658F2A390B",
     "homeGoals": 0,
-    "awayGoals": 1,
+    "awayGoals": 4,
     "venue": "ICERINK (Yellow)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "number": 38,
+        "firstName": "Jiří",
+        "lastName": "Ulbrich"
+      },
+      {
+        "teamId": "9072AFD0-F46B-4655-9A19-11658F2A390B",
+        "number": 77,
+        "firstName": "Daniel",
+        "lastName": "Hnízdil"
+      }
+    ]
   },
   {
     "gameId": "F6301CCE-98CA-11F1-8BDF-EF2495D048F3",
@@ -2933,13 +2946,26 @@
     "date": "2026-12-06",
     "time": "18:45",
     "start": "2026-12-06T18:45:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1004F911-326D-4952-8D08-B07517442A86",
     "awayTeamId": "C06BA05B-F15F-4E2F-8055-BC21A7F8087E",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 0,
+    "awayGoals": 7,
     "venue": "ICERINK (Yellow)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "C06BA05B-F15F-4E2F-8055-BC21A7F8087E",
+        "number": 58,
+        "firstName": "Matyáš",
+        "lastName": "Krijt"
+      },
+      {
+        "teamId": "1004F911-326D-4952-8D08-B07517442A86",
+        "number": 66,
+        "firstName": "Daniel",
+        "lastName": "Terč"
+      }
+    ]
   },
   {
     "gameId": "F62CC167-98CA-11F1-8BDF-EF2495D048F3",
@@ -2948,13 +2974,26 @@
     "date": "2026-12-06",
     "time": "20:15",
     "start": "2026-12-06T20:15:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "6F6C0020-1BDC-11F1-A295-7F76C73382B7",
     "awayTeamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 2,
+    "awayGoals": 1,
     "venue": "ICEARENA Kateřinky",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "6F6C0020-1BDC-11F1-A295-7F76C73382B7",
+        "number": 1,
+        "firstName": "Jindřich",
+        "lastName": "Berka"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "number": 2,
+        "firstName": "Radek",
+        "lastName": "Holub"
+      }
+    ]
   },
   {
     "gameId": "F81B23E1-98CA-11F1-8BDF-EF2495D048F3",
