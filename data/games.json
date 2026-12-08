@@ -3002,13 +3002,26 @@
     "date": "2026-12-07",
     "time": "19:30",
     "start": "2026-12-07T19:30:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
     "awayTeamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 1,
+    "awayGoals": 5,
     "venue": "ICEARENA Kateřinky",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
+        "number": 44,
+        "firstName": "Luboš ",
+        "lastName": "Velebil"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "number": 88,
+        "firstName": "Martin",
+        "lastName": "Znamenáček"
+      }
+    ]
   },
   {
     "gameId": "F63266B0-98CA-11F1-8BDF-EF2495D048F3",
@@ -3017,13 +3030,26 @@
     "date": "2026-12-07",
     "time": "20:00",
     "start": "2026-12-07T20:00:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "7B35DB20-5849-11F1-9FC5-B7618A8B7F6A",
     "awayTeamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 14,
+    "awayGoals": 0,
     "venue": "SPM Aréna",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "number": 3,
+        "firstName": "Tomáš",
+        "lastName": "Lehovec"
+      },
+      {
+        "teamId": "7B35DB20-5849-11F1-9FC5-B7618A8B7F6A",
+        "number": 14,
+        "firstName": "Lukáš",
+        "lastName": "Hradil"
+      }
+    ]
   },
   {
     "gameId": "F630B908-98CA-11F1-8BDF-EF2495D048F3",
@@ -3032,13 +3058,26 @@
     "date": "2026-12-07",
     "time": "21:30",
     "start": "2026-12-07T21:30:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
     "awayTeamId": "3F423CC6-FBE3-4999-9234-0000F5BC5E8C",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 4,
+    "awayGoals": 3,
     "venue": "ICERINK (Red)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "3F423CC6-FBE3-4999-9234-0000F5BC5E8C",
+        "number": 61,
+        "firstName": "František",
+        "lastName": "Rochl"
+      },
+      {
+        "teamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
+        "number": 91,
+        "firstName": "Jakub",
+        "lastName": "Židoň"
+      }
+    ]
   },
   {
     "gameId": "F6296600-98CA-11F1-8BDF-EF2495D048F3",
