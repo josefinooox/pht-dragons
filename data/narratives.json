@@ -155,6 +155,18 @@
       "Na střely byl přitom zápas vyrovnaný, 32:34. Nejlepším hráčem za nás byl vyhlášen Martin Vrbka."
     ]
   },
+  "F81B23E1-98CA-11F1-8BDF-EF2495D048F3": {
+    "key": "9beb742c4bb3bc80",
+    "model": "claude-code",
+    "generatedAt": "2026-12-08T06:15:12.612Z",
+    "summary": "S HC Car-Back jsme v pondělí prohráli 1:5, i když jsme na střely vyhráli 31:19. Soupeř rozhodl už v první třetině a Petr Adam si připsal dva góly a asistenci. Naši čest zachránil Michal Lázňovský.",
+    "narrative": [
+      "V pondělí 7. prosince jsme v ICEARENĚ Kateřinky narazili na HC Car-Back a začátek se nám nepovedl. Už v šesté minutě otevřel skóre Petr Adam po přihrávce Filipa Hurdy a v deváté minutě přidal v přesilovce druhý gól Martin Srb. Po první třetině tak bylo 0:2.",
+      "Ve druhé třetině jsme se zkusili vrátit do hry. V 18. minutě snížil Michal Lázňovský po přihrávce Tomáše Cidlinského na 1:2 a bylo na čem stavět. Jenže v 28. minutě zvýšil Tomáš Meruna po asistenci Martina Srba na 1:3 a soupeř si udržel odstup.",
+      "Třetí třetina patřila Car-Backu. V 38. minutě se podruhé trefil Petr Adam, tentokrát s asistencemi Martina Srba a Eduarda Synáka, a v 43. minutě přidal pátý gól Filip Hurda. Konečných 1:5 je pro nás hořké.",
+      "Čísla přitom vypadají o trochu líp, než výsledek: na branku jsme vystřelili 31krát, soupeř 19krát, a vyloučení jsme měli jen jedno proti třem soupeřovým. Za nás byl vyhlášen nejlepším hráčem Martin Znamenáček, za soupeře Luboš Velebil. Příště musíme víc střel proměnit v góly."
+    ]
+  },
   "round:2026-10-05": {
     "key": "7294e8a22a79c401",
     "model": "claude-code",
@@ -253,6 +265,17 @@
       "Největší výsledek týdne přišel ve středu 2. prosince, kdy HC Car-Back v Měchenicích vyhrál 16:0 nad domácími Caesars. Takový výsledek se nevidí každý týden. Téhož dne Golden Bears porazili HC Scorpions Praha 7:3. V neděli pak HC Strašáci vyhráli 6:2 nad Projektovým ústavem, HC Gladiators zvítězili 4:0 u Ducks Stars a Gaston Seals vyhráli 7:0 na HC Taste.",
       "Nejtěsnější byl zápas Winter Foxes s HC Raptors, který skončil 2:1 pro Foxes. Raptors přitom byli před týdnem druzí. Remíza 5:5 mezi HC Prague Wolves B a HC Alligators byla jediná v týdnu a nabídla deset gólů.",
       "V tabulce se nejvíc posunuli Gladiators, kteří poskočili ze čtvrtého místa na druhé. Naopak Ducks Stars spadli ze třetího na páté a Projektový ústav z jedenáctého na třinácté. Vede stále Golden Bears, mají 30 bodů po 16 zápasech."
+    ]
+  },
+  "round:2026-12-07": {
+    "key": "389d60a8dc03157f",
+    "model": "claude-code",
+    "generatedAt": "2026-12-08T06:15:12.612Z",
+    "summary": "V týdnu 7.–13. prosince zatím padlo 27 gólů ve třech zápasech, z toho 14 v jediném: HC Scorpions Praha rozdrtili Měchenice Caesars 14:0. My jsme prohráli s HC Car-Back 1:5 a klesli na 7. místo.",
+    "narrative": [
+      "Zatím se v tomto týdnu odehrály tři zápasy a největší povyk způsobil HC Scorpions Praha, který doma vyhrál nad Měchenice Caesars 14:0. Jinak to byl týden bez překvapení podle tabulky. Golden Bears, lídr skupiny, porazili Prague Pigeons B 4:3, i když jim soupeř dost zatápěl.",
+      "Nás se týkal zápas s HC Car-Back, který jsme prohráli 1:5. Car-Back si polepšil z 8. na 6. místo, my jsme se s 16 body posunuli na 7. příčku z celkových 17 týmů. Je to škoda, ale nic není ztracené.",
+      "Čelo tabulky se nezměnilo: Golden Bears vedou s 32 body po 17 zápasech. Týden ještě neskončil, takže se můžeme těšit na další výsledky."
     ]
   }
 }
