@@ -2030,16 +2030,16 @@
     "venue": "ICEARENA Kateřinky",
     "stars": [
       {
-        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
-        "number": 20,
-        "firstName": "Lukáš ",
-        "lastName": "Maršík "
-      },
-      {
         "teamId": "7CD9D71C-D10A-43F2-A94B-E8E7ACCFD8F2",
         "number": 87,
         "firstName": "Marek",
         "lastName": "Pihorňa"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "number": 20,
+        "firstName": "Lukáš ",
+        "lastName": "Maršík "
       }
     ]
   },
@@ -2814,16 +2814,16 @@
     "venue": "ICEARENA Kateřinky",
     "stars": [
       {
-        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
-        "number": 89,
-        "firstName": "Petr",
-        "lastName": "Janouškovec"
-      },
-      {
         "teamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
         "number": 16,
         "firstName": "Tomáš",
         "lastName": "Kriesman"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "number": 89,
+        "firstName": "Petr",
+        "lastName": "Janouškovec"
       }
     ]
   },
