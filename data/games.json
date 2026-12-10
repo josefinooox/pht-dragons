@@ -3114,13 +3114,26 @@
     "date": "2026-12-09",
     "time": "20:00",
     "start": "2026-12-09T20:00:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1F80FDBA-3DC1-4F77-87D7-905ADD68B1A3",
     "awayTeamId": "7CD9D71C-D10A-43F2-A94B-E8E7ACCFD8F2",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 6,
+    "awayGoals": 6,
     "venue": "SPM Aréna",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "7CD9D71C-D10A-43F2-A94B-E8E7ACCFD8F2",
+        "number": 10,
+        "firstName": "Kamil",
+        "lastName": "Kaiser"
+      },
+      {
+        "teamId": "1F80FDBA-3DC1-4F77-87D7-905ADD68B1A3",
+        "number": 89,
+        "firstName": "Marek",
+        "lastName": "Wimmer"
+      }
+    ]
   },
   {
     "gameId": "F631A36B-98CA-11F1-8BDF-EF2495D048F3",
@@ -3129,13 +3142,26 @@
     "date": "2026-12-09",
     "time": "21:30",
     "start": "2026-12-09T21:30:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "053398E3-FF69-470F-87F2-7D570FF36820",
     "awayTeamId": "9072AFD0-F46B-4655-9A19-11658F2A390B",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 3,
+    "awayGoals": 9,
     "venue": "SPM Aréna",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "number": 91,
+        "firstName": "Ondřej",
+        "lastName": "Heřman"
+      },
+      {
+        "teamId": "9072AFD0-F46B-4655-9A19-11658F2A390B",
+        "number": 14,
+        "firstName": "Tomáš",
+        "lastName": "Meduna"
+      }
+    ]
   },
   {
     "gameId": "F632189C-98CA-11F1-8BDF-EF2495D048F3",
