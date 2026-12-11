@@ -3198,13 +3198,26 @@
     "date": "2026-12-10",
     "time": "22:00",
     "start": "2026-12-10T22:00:00+01:00",
-    "status": "running",
+    "status": "finished",
     "homeTeamId": "6F6C0020-1BDC-11F1-A295-7F76C73382B7",
     "awayTeamId": "C06BA05B-F15F-4E2F-8055-BC21A7F8087E",
-    "homeGoals": 0,
-    "awayGoals": 0,
+    "homeGoals": 3,
+    "awayGoals": 5,
     "venue": "Sportovní hala Fortuna",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "C06BA05B-F15F-4E2F-8055-BC21A7F8087E",
+        "number": 95,
+        "firstName": "Martin",
+        "lastName": "Bílek"
+      },
+      {
+        "teamId": "6F6C0020-1BDC-11F1-A295-7F76C73382B7",
+        "number": 94,
+        "firstName": "Jiří",
+        "lastName": "Šulc"
+      }
+    ]
   },
   {
     "gameId": "F62C9A60-98CA-11F1-8BDF-EF2495D048F3",
