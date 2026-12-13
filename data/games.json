@@ -3226,13 +3226,26 @@
     "date": "2026-12-13",
     "time": "15:45",
     "start": "2026-12-13T15:45:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "7B35DB20-5849-11F1-9FC5-B7618A8B7F6A",
     "awayTeamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 3,
+    "awayGoals": 8,
     "venue": "ICEARENA Kateřinky",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "7B35DB20-5849-11F1-9FC5-B7618A8B7F6A",
+        "number": 47,
+        "firstName": "Pavel ",
+        "lastName": "Sláma"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "number": 87,
+        "firstName": "Robert",
+        "lastName": "Komarovský"
+      }
+    ]
   },
   {
     "gameId": "F6306AE0-98CA-11F1-8BDF-EF2495D048F3",
@@ -3241,13 +3254,26 @@
     "date": "2026-12-13",
     "time": "15:45",
     "start": "2026-12-13T15:45:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "9072AFD0-F46B-4655-9A19-11658F2A390B",
     "awayTeamId": "6F6C0020-1BDC-11F1-A295-7F76C73382B7",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 4,
+    "awayGoals": 3,
     "venue": "ICERINK (Yellow)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "6F6C0020-1BDC-11F1-A295-7F76C73382B7",
+        "number": 88,
+        "firstName": "Dominik",
+        "lastName": "Krásný"
+      },
+      {
+        "teamId": "9072AFD0-F46B-4655-9A19-11658F2A390B",
+        "number": 42,
+        "firstName": "Tomáš",
+        "lastName": "Adamec"
+      }
+    ]
   },
   {
     "gameId": "F62DABCD-98CA-11F1-8BDF-EF2495D048F3",
@@ -3256,13 +3282,26 @@
     "date": "2026-12-13",
     "time": "17:15",
     "start": "2026-12-13T17:15:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
     "awayTeamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 2,
+    "awayGoals": 9,
     "venue": "ICERINK (Yellow)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "number": 77,
+        "firstName": "Pavel",
+        "lastName": "Štěpánovský "
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "number": 41,
+        "firstName": "Jiří",
+        "lastName": "Hnátek"
+      }
+    ]
   },
   {
     "gameId": "F631CA71-98CA-11F1-8BDF-EF2495D048F3",
@@ -3271,13 +3310,26 @@
     "date": "2026-12-13",
     "time": "18:45",
     "start": "2026-12-13T18:45:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "1004F911-326D-4952-8D08-B07517442A86",
     "awayTeamId": "3F423CC6-FBE3-4999-9234-0000F5BC5E8C",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 0,
+    "awayGoals": 5,
     "venue": "ICERINK (Yellow)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "1004F911-326D-4952-8D08-B07517442A86",
+        "number": 66,
+        "firstName": "Roman",
+        "lastName": "Malík"
+      },
+      {
+        "teamId": "3F423CC6-FBE3-4999-9234-0000F5BC5E8C",
+        "number": 87,
+        "firstName": "Martin",
+        "lastName": "Lívanec"
+      }
+    ]
   },
   {
     "gameId": "F62F0B51-98CA-11F1-8BDF-EF2495D048F3",
@@ -3286,13 +3338,26 @@
     "date": "2026-12-13",
     "time": "20:00",
     "start": "2026-12-13T20:00:00+01:00",
-    "status": "scheduled",
+    "status": "finished",
     "homeTeamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
     "awayTeamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 3,
+    "awayGoals": 3,
     "venue": "SPM Aréna",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
+        "number": 94,
+        "firstName": "Tomáš",
+        "lastName": "Voslař"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "number": 66,
+        "firstName": "Jiří",
+        "lastName": "Mareš"
+      }
+    ]
   },
   {
     "gameId": "F62E6F1C-98CA-11F1-8BDF-EF2495D048F3",
