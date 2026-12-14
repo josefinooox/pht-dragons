@@ -48,6 +48,18 @@
       "Ve třetí třetině jsme už nic nepustili a ve 31. minutě zlomil zápas definitivně Pavel Dorničák, který si připsal druhý gól večera, 5:1. Střel bylo skoro stejně, my jsme jich měli 26 a Alligators 25. Rozdíl byl v tom, jak jsme využili začátek zápasu. Dorničák byl právem vyhlášen hvězdou zápasu a Martin Vrbka přidal dvě asistence."
     ]
   },
+  "F62C9A60-98CA-11F1-8BDF-EF2495D048F3": {
+    "key": "ae14e6c72f70e8c3",
+    "model": "claude-code",
+    "generatedAt": "2026-12-14T06:15:17.237Z",
+    "summary": "S HC Scorpions Praha jsme vyhráli 8:3 a otočili jsme zápas ze stavu 1:2. Hattrickem se blýskl Martin Znamenáček, my jsme druhou a třetí třetinu vyhráli 4:1 a 3:0.",
+    "narrative": [
+      "Do zápasu s HC Scorpions Praha jsme šli výborně. Už v 7. minutě otevřel skóre Martin Znamenáček a bylo 1:0. Jenže soupeř odpověděl: v 9. minutě vyrovnal Lukáš Hradil po přihrávce Pavla Slámy a těsně před koncem první třetiny, v 15. minutě, poslal Scorpions do vedení Dominik Bláha. Do kabin jsme tak šli za stavu 1:2.",
+      "Druhá třetina byla naše. Hned v 21. minutě vyrovnal Robert Komarovský po přihrávce Davida Štrose. Bláha sice ve 24. minutě znovu dostal soupeře do vedení, ale odpověď přišla za pár vteřin: Tomáš Pražan srovnal na 3:3 po přihrávce Znamenáčka. Ještě v 25. minutě Znamenáček po přihrávce Pavla Dorničáka otočil na 4:3 a ve 27. minutě zvýšil Martin Vrbka na 5:3, když mu přihrával Michal Lázňovský. Třetina skončila 4:1 pro nás.",
+      "Ve třetí třetině jsme už nic nenechali náhodě. Znamenáček dal ve 33. minutě svůj třetí gól, Štros přidal ve 38. minutě na 7:3 a ve 42. minutě uzavřel skóre Vrbka, pro kterého to byl druhý gól v zápase. Skončilo to 8:3.",
+      "Na střely jsme vyhráli 38:24 a vyhráli jsme i vhazování, 21:18. Soupeř šel jednou do vyloučení, Jan Rejthar dostal za podrážení 1:45, my jsme žádné trestné minuty nenasbírali. Za nás byl hvězdou zápasu vyhlášen Robert Komarovský, nejproduktivnější byl ale Znamenáček se třemi góly a jednou asistencí."
+    ]
+  },
   "F62CC165-98CA-11F1-8BDF-EF2495D048F3": {
     "key": "1f61addaa1986615",
     "model": "claude-code",
@@ -268,14 +280,14 @@
     ]
   },
   "round:2026-12-07": {
-    "key": "89cdec7d7a3ed098",
+    "key": "4d60a9222596244e",
     "model": "claude-code",
-    "generatedAt": "2026-12-12T06:15:08.800Z",
-    "summary": "Týden 7.–13. prosince byl pro nás hořký: s HC Car-Back jsme prohráli 1:5 a spadli na 7. místo. Nejvíc se ale mluví o výsledcích HC Ducks Stars (17:2 proti Rekreantům) a Scorpions Praha (14:0 s Caesars).",
+    "generatedAt": "2026-12-14T06:15:17.237Z",
+    "summary": "V týdnu 7.–13. prosince jsme odehráli dva zápasy: s HC Car-Back jsme prohráli 1:5, ale s HC Scorpions Praha jsme se vrátili výhrou 8:3. Nejvyšší výhru týdne má HC Ducks Stars, který vyhrál 17:2 u HC Rekreanti Praha.",
     "narrative": [
-      "Padlo 82 gólů a některé zápasy vypadaly spíš jako tréninková střelba. HC Ducks Stars rozstříleli HC Rekreanti Praha 17:2 a HC Scorpions Praha vyhráli nad Měchenice Caesars 14:0. Gladiators si v zápase s Prague Wolves B připsali výhru 9:3 a Strašáci s Alligators si to rozdali nerozhodně 6:6.",
-      "V tabulce se nejvíc posunuly tři týmy. Ducks Stars poskočili z pátého na třetí místo, HC Car-Back z osmého na šesté a Alligators z dvanáctého na desáté. Překvapením týdne byla výhra Gaston Seals, devátých před týdnem, 5:3 nad čtvrtými Winter Foxes. Lídr Golden Bears zůstal na čele s 32 body po 17 zápasech a Prague Pigeons B porazil 4:3.",
-      "My jsme v pondělí podlehli HC Car-Back 1:5 a z šestého místa jsme spadli na sedmé, máme 16 bodů. Car-Back si přitom ještě ve čtvrtek připsali výhru 4:0 nad Rekreanty. Tak to prostě někdy je, příště to chceme otočit."
+      "Týden začal pro nás špatně, v pondělí jsme doma prohráli s HC Car-Back 1:5. V neděli jsme si to ale spravili a vyhráli jsme 8:3 u HC Scorpions Praha, kteří před týdnem byli v tabulce patnáctí. Dnes jsme sedmí s 18 body z 17 týmů ve skupině.",
+      "Nejvíc gólů padlo v zápase HC Rekreanti Praha s HC Ducks Stars, který skončil 2:17, a Ducks Stars se tím posunuli z pátého místa na třetí. Scorpions si zase v pondělí zastříleli proti Měchenice Caesars, 14:0. Mezi překvapeními týdne vyčnívá výhra Gaston Seals, devátých před týdnem, nad čtvrtými Winter Foxes 5:3, a vítězství Prague Pigeons B nad HC Taste 5:0.",
+      "Nejvíc si polepšil HC Car-Back, který se se dvěma výhrami a remízou posunul z osmého místa na páté. Projektový ústav se posunul z třináctého na desáté. Čelo tabulky drží dál Golden Bears s 32 body po 17 zápasech, kteří v týdnu porazili Prague Pigeons B 4:3."
     ]
   }
 }
