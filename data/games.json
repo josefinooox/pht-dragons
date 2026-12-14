@@ -4680,6 +4680,21 @@
     "stars": []
   },
   {
+    "gameId": "F630E01F-98CA-11F1-8BDF-EF2495D048F3",
+    "phaseId": "FE03DED0-869D-11F1-BDD5-8958B510B6A2",
+    "phaseName": "Základní část",
+    "date": "2027-02-21",
+    "time": "20:15",
+    "start": "2027-02-21T20:15:00+01:00",
+    "status": "scheduled",
+    "homeTeamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+    "awayTeamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
+    "homeGoals": null,
+    "awayGoals": null,
+    "venue": "ICEARENA Kateřinky",
+    "stars": []
+  },
+  {
     "gameId": "F62D0F86-98CA-11F1-8BDF-EF2495D048F3",
     "phaseId": "FE03DED0-869D-11F1-BDD5-8958B510B6A2",
     "phaseName": "Základní část",
@@ -5550,21 +5565,6 @@
     "stars": []
   },
   {
-    "gameId": "F62F5977-98CA-11F1-8BDF-EF2495D048F3",
-    "phaseId": "FE03DED0-869D-11F1-BDD5-8958B510B6A2",
-    "phaseName": "Základní část",
-    "date": "2027-04-11",
-    "time": "15:45",
-    "start": "2027-04-11T15:45:00+02:00",
-    "status": "scheduled",
-    "homeTeamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
-    "awayTeamId": "3F423CC6-FBE3-4999-9234-0000F5BC5E8C",
-    "homeGoals": null,
-    "awayGoals": null,
-    "venue": "ICERINK (Yellow)",
-    "stars": []
-  },
-  {
     "gameId": "F62A295B-98CA-11F1-8BDF-EF2495D048F3",
     "phaseId": "FE03DED0-869D-11F1-BDD5-8958B510B6A2",
     "phaseName": "Základní část",
@@ -5580,15 +5580,15 @@
     "stars": []
   },
   {
-    "gameId": "F81B23F0-98CA-11F1-8BDF-EF2495D048F3",
+    "gameId": "F62F5977-98CA-11F1-8BDF-EF2495D048F3",
     "phaseId": "FE03DED0-869D-11F1-BDD5-8958B510B6A2",
     "phaseName": "Základní část",
     "date": "2027-04-11",
     "time": "17:15",
     "start": "2027-04-11T17:15:00+02:00",
     "status": "scheduled",
-    "homeTeamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
-    "awayTeamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
+    "homeTeamId": "7973D5A7-0DF3-4175-9CDE-E430DCB9B657",
+    "awayTeamId": "3F423CC6-FBE3-4999-9234-0000F5BC5E8C",
     "homeGoals": null,
     "awayGoals": null,
     "venue": "ICERINK (Yellow)",
