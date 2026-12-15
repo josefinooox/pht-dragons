@@ -12649,7 +12649,7 @@
   },
   "F62DABCD-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797248701576,
+    "checkedAt": 1797325355545,
     "complete": true,
     "goals": [
       {
@@ -17595,6 +17595,246 @@
       }
     ]
   },
+  "F62E6F1C-98CA-11F1-8BDF-EF2495D048F3": {
+    "version": 1,
+    "checkedAt": 1797325357176,
+    "complete": true,
+    "goals": [
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "scorer": {
+          "playerId": "2123E26B-3BE2-4D18-9856-01DF18BDC374",
+          "name": "Lukáš Popelka",
+          "number": 4
+        },
+        "assists": []
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "scorer": {
+          "playerId": "EBAA09F5-54D6-43E7-B4BD-B0DA36B9003D",
+          "name": "Martin Zbránek",
+          "number": 34
+        },
+        "assists": []
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "scorer": {
+          "playerId": "525B8F11-F485-436D-A88D-FC49D74D8388",
+          "name": "Petr Kapička",
+          "number": 10
+        },
+        "assists": [
+          {
+            "playerId": "895EB7AE-E34E-4B79-A3FD-DCE75B7DC742",
+            "name": "Mário Ábel",
+            "number": 61
+          }
+        ]
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "scorer": {
+          "playerId": "9355E930-5BC5-11EE-815E-33DF03E6C622",
+          "name": "Jáchym Rezek",
+          "number": 25
+        },
+        "assists": [
+          {
+            "playerId": "895EB7AE-E34E-4B79-A3FD-DCE75B7DC742",
+            "name": "Mário Ábel",
+            "number": 61
+          }
+        ]
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "scorer": {
+          "playerId": "2123E26B-3BE2-4D18-9856-01DF18BDC374",
+          "name": "Lukáš Popelka",
+          "number": 4
+        },
+        "assists": [
+          {
+            "playerId": "22540280-9445-11EF-B47B-6F008F09C85F",
+            "name": "Ondřej Neubauer",
+            "number": 1
+          }
+        ]
+      }
+    ],
+    "lineup": [
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "EBAA09F5-54D6-43E7-B4BD-B0DA36B9003D",
+        "name": "Martin Zbránek",
+        "number": 34,
+        "position": "Ú"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "B6013B28-D6E0-4AB1-8AC5-84549B310C0D",
+        "name": "Michal Kapcala",
+        "number": 27,
+        "position": "Ú"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "9355E930-5BC5-11EE-815E-33DF03E6C622",
+        "name": "Jáchym Rezek",
+        "number": 25,
+        "position": "Ú"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "525B8F11-F485-436D-A88D-FC49D74D8388",
+        "name": "Petr Kapička",
+        "number": 10,
+        "position": "Ú"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "CD7B7094-74B8-42B4-B656-63A60B71631C",
+        "name": "Radek Postupa",
+        "number": 77,
+        "position": "O"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "895EB7AE-E34E-4B79-A3FD-DCE75B7DC742",
+        "name": "Mário Ábel",
+        "number": 61,
+        "position": "Ú"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "5127AA20-5F65-4EA1-82B5-5167A4BAA434",
+        "name": "Petr Pilař",
+        "number": 84,
+        "position": "O"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "23BB005F-971B-4B91-90CF-079836A489C0",
+        "name": "Martin Fabík",
+        "number": 88,
+        "position": "Ú"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "27473A81-05AE-4245-B754-AE3776FE8CE7",
+        "name": "Ondřej Frössl",
+        "number": 35,
+        "position": "G"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "05B79466-206C-4F07-82DE-12B9175B1FEF",
+        "name": "Jiří Ulbrich",
+        "number": 38,
+        "position": "O"
+      },
+      {
+        "teamId": "6814C2F0-5632-11F0-AF34-49A61572EC3A",
+        "playerId": "A3382630-A34D-11EF-BB74-45B4A33ABF28",
+        "name": "Michal Křenek",
+        "number": 22,
+        "position": "O"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "6FB5D2F0-7FB1-11EE-995D-DF773013F07F",
+        "name": "Lukáš Kramer",
+        "number": 86,
+        "position": "G"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "E2732D9C-39A5-4079-A212-B2208B9C5D2F",
+        "name": "Matěj Řehák",
+        "number": 18,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "4EDB95A0-8712-11F0-800C-EB675E7F384A",
+        "name": "Bohdan Povýšil",
+        "number": 33,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "F91B0327-91F2-48B7-9A92-72588A730BF7",
+        "name": "Ondřej Heřman",
+        "number": 91,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "6A1FE680-A3F3-11EE-9783-D3230B67DDA3",
+        "name": "Matúš Machovič",
+        "number": 38,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "9B8386C0-9A52-11F1-ACC8-13CF907F4CF9",
+        "name": "Ondřej Viktorin",
+        "number": 7,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "703144BA-50CA-4F99-87F4-66CC0FB365DC",
+        "name": "Jiří Janoušek",
+        "number": 12,
+        "position": "O"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "BA964A5F-E119-4A97-8B6C-9CACE9836449",
+        "name": "Jonáš Krása",
+        "number": 25,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "897D4EF0-65B9-11EE-A3B9-A793F763BE58",
+        "name": "Petr Morávek",
+        "number": 23,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "2123E26B-3BE2-4D18-9856-01DF18BDC374",
+        "name": "Lukáš Popelka",
+        "number": 4,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "22540280-9445-11EF-B47B-6F008F09C85F",
+        "name": "Ondřej Neubauer",
+        "number": 1,
+        "position": "Ú"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "F9C80120-56F3-11EE-998C-239024914A90",
+        "name": "Ondřej Hladík",
+        "number": 20,
+        "position": "O"
+      },
+      {
+        "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
+        "playerId": "8609610C-F421-469E-B3DE-D56B857A5EC9",
+        "name": "Petr Cíp",
+        "number": 83,
+        "position": "O"
+      }
+    ]
+  },
   "F62E9628-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
     "checkedAt": 1796364936123,
@@ -20123,7 +20363,7 @@
   },
   "F62F0B51-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797248702214,
+    "checkedAt": 1797325356820,
     "complete": true,
     "goals": [
       {
@@ -25305,7 +25545,7 @@
   },
   "F6306AE0-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797248701259,
+    "checkedAt": 1797325355180,
     "complete": true,
     "goals": [
       {
@@ -30225,7 +30465,7 @@
   },
   "F631CA71-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797248701894,
+    "checkedAt": 1797325356286,
     "complete": true,
     "goals": [
       {
