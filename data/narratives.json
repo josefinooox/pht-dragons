@@ -167,6 +167,18 @@
       "Na střely byl přitom zápas vyrovnaný, 32:34. Nejlepším hráčem za nás byl vyhlášen Martin Vrbka."
     ]
   },
+  "F6328DC4-98CA-11F1-8BDF-EF2495D048F3": {
+    "key": "5c26ca8c9e711d28",
+    "model": "claude-code",
+    "generatedAt": "2026-12-16T06:10:26.007Z",
+    "summary": "S Měchenice Caesars jsme v úterý v Sportovní hale Fortuna vyhráli 7:1. Zápas jsme měli pod kontrolou už po první třetině a hlavní hvězdou byl Martin Znamenáček, který dal pět gólů.",
+    "narrative": [
+      "Do zápasu jsme vlétli skvěle. Už ve třetí minutě otevřel skóre Martin Znamenáček po přihrávce Vojtěcha Chloupka a hned vzápětí, po pouhých 22 sekundách, přidal druhý gól Jakub Vlček s asistencí Roberta Komarovského. V osmé minutě to byl opět Znamenáček, tentokrát na přihrávku Tomáše Pražana, a po první třetině bylo 3:0.",
+      "Ve druhé třetině jsme drželi náskok. Znamenáček svým čtvrtým gólem zvýšil na 4:0, jenže Měchenice Caesars se hned vzápětí ozvaly: Pavel Červenka po přihrávce Petra Janouškovce snížil na 4:1. Odpověď přišla za pár sekund, Znamenáček znovu našel cestu do branky a bylo 5:1. Druhou třetinu jsme tak vyhráli 2:1.",
+      "Ve třetí části jsme zápas dohráli v klidu. Martin Vrbka po přihrávce Pavla Dorničáka dal šestý gól a o minutu a půl později uzavřel skóre Znamenáček, opět s Pražanem na asistenci. Konečných 7:1 je jasná věc.",
+      "Čísla sedí k výsledku: na branku jsme vystřelili 37krát, soupeř 12krát, a vyhráli jsme i vhazování 18:11. Dostali jsme jedno vyloučení, Chloupek za hákování, a v přesilovce nedal nikdo z nás ani soupeř. Znamenáček s pěti góly byl vyhlášen hvězdou zápasu, Pražan přidal tři asistence."
+    ]
+  },
   "F81B23E1-98CA-11F1-8BDF-EF2495D048F3": {
     "key": "9beb742c4bb3bc80",
     "model": "claude-code",
@@ -288,6 +300,17 @@
       "Týden začal pro nás špatně, v pondělí jsme doma prohráli s HC Car-Back 1:5. V neděli jsme si to ale spravili a vyhráli jsme 8:3 u HC Scorpions Praha, kteří před týdnem byli v tabulce patnáctí. Dnes jsme sedmí s 18 body z 17 týmů ve skupině.",
       "Nejvíc gólů padlo v zápase HC Rekreanti Praha s HC Ducks Stars, který skončil 2:17, a Ducks Stars se tím posunuli z pátého místa na třetí. Scorpions si zase v pondělí zastříleli proti Měchenice Caesars, 14:0. Mezi překvapeními týdne vyčnívá výhra Gaston Seals, devátých před týdnem, nad čtvrtými Winter Foxes 5:3, a vítězství Prague Pigeons B nad HC Taste 5:0.",
       "Nejvíc si polepšil HC Car-Back, který se se dvěma výhrami a remízou posunul z osmého místa na páté. Projektový ústav se posunul z třináctého na desáté. Čelo tabulky drží dál Golden Bears s 32 body po 17 zápasech, kteří v týdnu porazili Prague Pigeons B 4:3."
+    ]
+  },
+  "round:2026-12-14": {
+    "key": "9b371a70ae607653",
+    "model": "claude-code",
+    "generatedAt": "2026-12-16T06:10:26.007Z",
+    "summary": "V týdnu 14.–20. prosince jsme my, PHT Dragons, vyhráli 7:1 nad Měchenice Caesars, což byla nejvyšší výhra týdne, a postoupili ze 7. na 5. místo. Jinak se hrálo těsně, všechny ostatní zápasy skončily rozdílem jednoho gólu nebo remízou.",
+    "narrative": [
+      "Zatím jsme v týdnu viděli čtyři zápasy a 30 gólů. HC Ducks Stars porazily HC Prague Wolves B 3:2, Prague Pigeons B si s HC Strašáci rozdělily body za 3:3 a v nejgólovějším zápase týdne vyhrál HC Gladiators 6:5 u HC Alligators.",
+      "My jsme se postarali o jasný výsledek: Měchenice Caesars jsme porazili 7:1, tedy o šest gólů. Posunuli jsme se ze 7. na 5. místo, máme 20 bodů z 15 zápasů. Posun nahoru zaznamenali i Prague Pigeons B, kteří se po remíze posunuli ze 13. na 11. místo.",
+      "Čelo tabulky se nezměnilo, vede stále Golden Bears s 32 body po 17 zápasech. Překvapení podle pořadí se tentokrát nekonalo. Týden ještě neskončil, takže se tabulka může dál hýbat."
     ]
   }
 }
