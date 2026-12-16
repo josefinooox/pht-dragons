@@ -9752,7 +9752,7 @@
   },
   "F62CE874-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797401448312,
+    "checkedAt": 1797435150236,
     "complete": true,
     "goals": [
       {
@@ -9773,11 +9773,16 @@
       {
         "teamId": "9072AFD0-F46B-4655-9A19-11658F2A390B",
         "scorer": {
-          "playerId": "9554A07D-C2AE-4BEC-98E9-C0BDADD82ED7",
-          "name": "Jaroslav Braun",
-          "number": 76
+          "playerId": "49B2AC50-6B0B-4FCD-8D03-8D2A4295DBF5",
+          "name": "Martin Švančárek",
+          "number": 38
         },
         "assists": [
+          {
+            "playerId": "9554A07D-C2AE-4BEC-98E9-C0BDADD82ED7",
+            "name": "Jaroslav Braun",
+            "number": 76
+          },
           {
             "playerId": "F7A6CDA0-EF42-11F1-91B2-6F268DCA7B8E",
             "name": "Jaroslav Stříbrný",
@@ -10415,7 +10420,7 @@
   },
   "F62D0F85-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797401447977,
+    "checkedAt": 1797435149878,
     "complete": true,
     "goals": [
       {
