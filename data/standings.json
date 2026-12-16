@@ -74,14 +74,14 @@
   {
     "rank": 7,
     "teamId": "6F6C0020-1BDC-11F1-A295-7F76C73382B7",
-    "played": 16,
+    "played": 17,
     "wins": 8,
     "draws": 3,
-    "losses": 5,
+    "losses": 6,
     "points": 19,
-    "goalsFor": 65,
-    "goalsAgainst": 46,
-    "penaltyMinutes": 99.5
+    "goalsFor": 70,
+    "goalsAgainst": 52,
+    "penaltyMinutes": 110
   },
   {
     "rank": 8,
@@ -98,14 +98,14 @@
   {
     "rank": 9,
     "teamId": "C06BA05B-F15F-4E2F-8055-BC21A7F8087E",
-    "played": 13,
-    "wins": 7,
+    "played": 14,
+    "wins": 8,
     "draws": 0,
     "losses": 6,
-    "points": 14,
-    "goalsFor": 51,
-    "goalsAgainst": 44,
-    "penaltyMinutes": 65
+    "points": 16,
+    "goalsFor": 54,
+    "goalsAgainst": 45,
+    "penaltyMinutes": 66.75
   },
   {
     "rank": 10,
@@ -121,6 +121,18 @@
   },
   {
     "rank": 11,
+    "teamId": "7B35DB20-5849-11F1-9FC5-B7618A8B7F6A",
+    "played": 15,
+    "wins": 5,
+    "draws": 1,
+    "losses": 9,
+    "points": 11,
+    "goalsFor": 70,
+    "goalsAgainst": 94,
+    "penaltyMinutes": 65.75
+  },
+  {
+    "rank": 12,
     "teamId": "3F423CC6-FBE3-4999-9234-0000F5BC5E8C",
     "played": 14,
     "wins": 3,
@@ -132,7 +144,7 @@
     "penaltyMinutes": 45.5
   },
   {
-    "rank": 12,
+    "rank": 13,
     "teamId": "7CD9D71C-D10A-43F2-A94B-E8E7ACCFD8F2",
     "played": 15,
     "wins": 3,
@@ -144,7 +156,7 @@
     "penaltyMinutes": 36.75
   },
   {
-    "rank": 13,
+    "rank": 14,
     "teamId": "1004F911-326D-4952-8D08-B07517442A86",
     "played": 14,
     "wins": 4,
@@ -156,7 +168,7 @@
     "penaltyMinutes": 70
   },
   {
-    "rank": 14,
+    "rank": 15,
     "teamId": "053398E3-FF69-470F-87F2-7D570FF36820",
     "played": 13,
     "wins": 3,
@@ -168,28 +180,16 @@
     "penaltyMinutes": 58.25
   },
   {
-    "rank": 15,
-    "teamId": "7B35DB20-5849-11F1-9FC5-B7618A8B7F6A",
-    "played": 14,
-    "wins": 4,
-    "draws": 1,
-    "losses": 9,
-    "points": 9,
-    "goalsFor": 64,
-    "goalsAgainst": 89,
-    "penaltyMinutes": 38.5
-  },
-  {
     "rank": 16,
     "teamId": "BC83FFA0-115E-11EF-ABB5-E111FF753123",
-    "played": 14,
+    "played": 15,
     "wins": 0,
     "draws": 1,
-    "losses": 13,
+    "losses": 14,
     "points": 1,
-    "goalsFor": 23,
-    "goalsAgainst": 93,
-    "penaltyMinutes": 43.75
+    "goalsFor": 24,
+    "goalsAgainst": 96,
+    "penaltyMinutes": 49
   },
   {
     "rank": 17,
