@@ -5965,6 +5965,371 @@
       }
     ]
   },
+  "F6328DC4-98CA-11F1-8BDF-EF2495D048F3": {
+    "version": 3,
+    "homeNick": "Caesars",
+    "awayNick": "Dragons",
+    "complete": true,
+    "shots": {
+      "home": 12,
+      "away": 37
+    },
+    "faceoffs": {
+      "home": 11,
+      "away": 18
+    },
+    "penaltyMinutes": {
+      "home": 0,
+      "away": 1.75
+    },
+    "stars": [
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "61D95EC0-8E53-11EF-862A-192122876EED",
+        "name": "Martin Znamenáček",
+        "number": 88,
+        "goals": 5,
+        "assists": 0
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "B7DD1050-6FE8-11F1-AE11-89EC3FB27116",
+        "name": "Pavel Červenka",
+        "number": 16,
+        "goals": 1,
+        "assists": 0
+      }
+    ],
+    "saves": {
+      "home": 30,
+      "away": 11
+    },
+    "lineup": [
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "94735EA0-A533-11F1-AEB1-F75ACD055096",
+        "name": "Martin Vrbka",
+        "number": 39,
+        "position": "Ú"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "61D95EC0-8E53-11EF-862A-192122876EED",
+        "name": "Martin Znamenáček",
+        "number": 88,
+        "position": "Ú"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "BF238C10-8933-11EF-98A4-DD4AE3BA1FAF",
+        "name": "Vojtěch Chloupek",
+        "number": 9,
+        "position": "Ú"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "99DEC440-F9DC-11F0-8FD7-59EDBBD8BA2F",
+        "name": "Tomáš Pražan",
+        "number": 61,
+        "position": "Ú"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "647F01C0-6950-11EF-A7A8-C329A5CE7DFE",
+        "name": "Michal Lázňovský",
+        "number": 22,
+        "position": "Ú"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "3EC175B0-BD3F-11EF-B96E-47CBB009A025",
+        "name": "Zdeněk Soukup",
+        "number": 23,
+        "position": "O"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "5B9DCC80-4344-11EF-862B-9F1C7F83A93C",
+        "name": "Jakub Vlček",
+        "number": 13,
+        "position": "O"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "A0A6CED0-2FE8-11F0-A074-D54B116105BC",
+        "name": "Robert Komarovský",
+        "number": 87,
+        "position": "Ú"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "3FB77700-4344-11EF-862B-9F1C7F83A93C",
+        "name": "Jakub Douděra",
+        "number": 77,
+        "position": "Ú"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "7EBBD810-0FD0-11F1-83B6-E36F4E52D436",
+        "name": "Pavel Dorničák",
+        "number": 19,
+        "position": "Ú"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "playerId": "9D9F6B10-F0ED-11EE-8997-5918958619DE",
+        "name": "Martin Udržal",
+        "number": 1,
+        "position": "G"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "640FD750-73E9-11F1-AC2F-BD32956023E5",
+        "name": "Erich Zakopal",
+        "number": 7,
+        "position": "O"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "F7E786D0-1DB0-11EF-8C7E-D3521B69D265",
+        "name": "Jiří Gabauer",
+        "number": 4,
+        "position": "G"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "FC4291A0-73D7-11F1-AC2F-BD32956023E5",
+        "name": "Vitaly Buravytskyy",
+        "number": 71,
+        "position": "O"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "B7DD1050-6FE8-11F1-AE11-89EC3FB27116",
+        "name": "Pavel Červenka",
+        "number": 16,
+        "position": "Ú"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "1A489C40-55AF-11F1-946D-FD2CBED7EE1D",
+        "name": "Tomáš Antoš",
+        "number": 83,
+        "position": "O"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "64A35120-DB99-11F1-916A-65C67077139F",
+        "name": "Vítězslav Maralík",
+        "number": 24,
+        "position": "O"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "04740D40-7013-11F1-AE11-89EC3FB27116",
+        "name": "Petr Janouškovec",
+        "number": 89,
+        "position": "Ú"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "DDD87420-7079-11F1-A484-03C8A10255F8",
+        "name": "Jan Stříbrný",
+        "number": 44,
+        "position": "Ú"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "53A55C80-DC4B-11F1-8D64-31338EA1DA0D",
+        "name": "Daniel Mišoň",
+        "number": 45,
+        "position": "Ú"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "playerId": "A40B37C0-73A6-11F1-AC2F-BD32956023E5",
+        "name": "Jan Čihák",
+        "number": 79,
+        "position": "Ú"
+      }
+    ],
+    "events": [
+      {
+        "type": "goal",
+        "period": "1",
+        "time": "2:52",
+        "sec": 172,
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "scorer": {
+          "playerId": "61D95EC0-8E53-11EF-862A-192122876EED",
+          "name": "Martin Znamenáček",
+          "number": 88
+        },
+        "assists": [
+          {
+            "playerId": "BF238C10-8933-11EF-98A4-DD4AE3BA1FAF",
+            "name": "Vojtěch Chloupek",
+            "number": 9
+          }
+        ],
+        "strength": "even"
+      },
+      {
+        "type": "goal",
+        "period": "1",
+        "time": "3:14",
+        "sec": 194,
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "scorer": {
+          "playerId": "5B9DCC80-4344-11EF-862B-9F1C7F83A93C",
+          "name": "Jakub Vlček",
+          "number": 13
+        },
+        "assists": [
+          {
+            "playerId": "A0A6CED0-2FE8-11F0-A074-D54B116105BC",
+            "name": "Robert Komarovský",
+            "number": 87
+          }
+        ],
+        "strength": "even"
+      },
+      {
+        "type": "goal",
+        "period": "1",
+        "time": "7:15",
+        "sec": 435,
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "scorer": {
+          "playerId": "61D95EC0-8E53-11EF-862A-192122876EED",
+          "name": "Martin Znamenáček",
+          "number": 88
+        },
+        "assists": [
+          {
+            "playerId": "99DEC440-F9DC-11F0-8FD7-59EDBBD8BA2F",
+            "name": "Tomáš Pražan",
+            "number": 61
+          }
+        ],
+        "strength": "even"
+      },
+      {
+        "type": "goal",
+        "period": "2",
+        "time": "18:51",
+        "sec": 1131,
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "scorer": {
+          "playerId": "61D95EC0-8E53-11EF-862A-192122876EED",
+          "name": "Martin Znamenáček",
+          "number": 88
+        },
+        "assists": [
+          {
+            "playerId": "99DEC440-F9DC-11F0-8FD7-59EDBBD8BA2F",
+            "name": "Tomáš Pražan",
+            "number": 61
+          }
+        ],
+        "strength": "even"
+      },
+      {
+        "type": "goal",
+        "period": "2",
+        "time": "19:03",
+        "sec": 1143,
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "scorer": {
+          "playerId": "B7DD1050-6FE8-11F1-AE11-89EC3FB27116",
+          "name": "Pavel Červenka",
+          "number": 16
+        },
+        "assists": [
+          {
+            "playerId": "04740D40-7013-11F1-AE11-89EC3FB27116",
+            "name": "Petr Janouškovec",
+            "number": 89
+          }
+        ],
+        "strength": "even"
+      },
+      {
+        "type": "goal",
+        "period": "2",
+        "time": "19:20",
+        "sec": 1160,
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "scorer": {
+          "playerId": "61D95EC0-8E53-11EF-862A-192122876EED",
+          "name": "Martin Znamenáček",
+          "number": 88
+        },
+        "assists": [
+          {
+            "playerId": "BF238C10-8933-11EF-98A4-DD4AE3BA1FAF",
+            "name": "Vojtěch Chloupek",
+            "number": 9
+          }
+        ],
+        "strength": "even"
+      },
+      {
+        "type": "penalty",
+        "period": "3",
+        "time": "32:10",
+        "sec": 1930,
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "player": {
+          "playerId": "BF238C10-8933-11EF-98A4-DD4AE3BA1FAF",
+          "name": "Vojtěch Chloupek",
+          "number": 9
+        },
+        "duration": "1:45",
+        "reason": "Hákování"
+      },
+      {
+        "type": "goal",
+        "period": "3",
+        "time": "35:23",
+        "sec": 2123,
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "scorer": {
+          "playerId": "94735EA0-A533-11F1-AEB1-F75ACD055096",
+          "name": "Martin Vrbka",
+          "number": 39
+        },
+        "assists": [
+          {
+            "playerId": "7EBBD810-0FD0-11F1-83B6-E36F4E52D436",
+            "name": "Pavel Dorničák",
+            "number": 19
+          }
+        ],
+        "strength": "even"
+      },
+      {
+        "type": "goal",
+        "period": "3",
+        "time": "37:03",
+        "sec": 2223,
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "scorer": {
+          "playerId": "61D95EC0-8E53-11EF-862A-192122876EED",
+          "name": "Martin Znamenáček",
+          "number": 88
+        },
+        "assists": [
+          {
+            "playerId": "99DEC440-F9DC-11F0-8FD7-59EDBBD8BA2F",
+            "name": "Tomáš Pražan",
+            "number": 61
+          }
+        ],
+        "strength": "even"
+      }
+    ]
+  },
   "F81B23E1-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 3,
     "homeNick": "Dragons",
