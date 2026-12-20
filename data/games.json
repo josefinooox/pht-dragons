@@ -3534,13 +3534,26 @@
     "date": "2026-12-20",
     "time": "15:45",
     "start": "2026-12-20T15:45:00+01:00",
-    "status": "scheduled",
+    "status": "running",
     "homeTeamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
     "awayTeamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 21,
+    "awayGoals": 1,
     "venue": "ICERINK (Yellow)",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
+        "number": 77,
+        "firstName": "Zdeněk",
+        "lastName": "Gregar"
+      },
+      {
+        "teamId": "77F30C30-6960-11F1-901E-A1A35E19FF53",
+        "number": 37,
+        "firstName": "Petr",
+        "lastName": "Král"
+      }
+    ]
   },
   {
     "gameId": "F631A366-98CA-11F1-8BDF-EF2495D048F3",
