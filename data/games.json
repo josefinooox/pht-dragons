@@ -3593,10 +3593,23 @@
     "status": "running",
     "homeTeamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
     "awayTeamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
-    "homeGoals": 3,
-    "awayGoals": 3,
+    "homeGoals": 5,
+    "awayGoals": 7,
     "venue": "SPM Aréna",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "number": 50,
+        "firstName": "Marek",
+        "lastName": "Voborník"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "number": 7,
+        "firstName": "Tomáš",
+        "lastName": "Prokop"
+      }
+    ]
   },
   {
     "gameId": "F62C2523-98CA-11F1-8BDF-EF2495D048F3",
@@ -3608,10 +3621,29 @@
     "status": "running",
     "homeTeamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
     "awayTeamId": "1004F911-326D-4952-8D08-B07517442A86",
-    "homeGoals": 4,
-    "awayGoals": 1,
+    "homeGoals": 9,
+    "awayGoals": 3,
     "venue": "ICEARENA Kateřinky",
-    "stars": []
+    "stars": [
+      {
+        "teamId": "1004F911-326D-4952-8D08-B07517442A86",
+        "number": 2,
+        "firstName": "Josef",
+        "lastName": "Kalabis"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "number": 61,
+        "firstName": "Tomáš",
+        "lastName": "Pražan"
+      },
+      {
+        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "number": 9,
+        "firstName": "Vojtěch",
+        "lastName": "Chloupek"
+      }
+    ]
   },
   {
     "gameId": "F630E013-98CA-11F1-8BDF-EF2495D048F3",
