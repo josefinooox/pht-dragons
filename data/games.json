@@ -3590,11 +3590,11 @@
     "date": "2026-12-20",
     "time": "20:00",
     "start": "2026-12-20T20:00:00+01:00",
-    "status": "running",
+    "status": "finished",
     "homeTeamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
     "awayTeamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
     "homeGoals": 5,
-    "awayGoals": 7,
+    "awayGoals": 8,
     "venue": "SPM Aréna",
     "stars": [
       {
@@ -3618,19 +3618,13 @@
     "date": "2026-12-20",
     "time": "20:15",
     "start": "2026-12-20T20:15:00+01:00",
-    "status": "running",
+    "status": "finished",
     "homeTeamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
     "awayTeamId": "1004F911-326D-4952-8D08-B07517442A86",
-    "homeGoals": 9,
-    "awayGoals": 3,
+    "homeGoals": 12,
+    "awayGoals": 4,
     "venue": "ICEARENA Kateřinky",
     "stars": [
-      {
-        "teamId": "1004F911-326D-4952-8D08-B07517442A86",
-        "number": 2,
-        "firstName": "Josef",
-        "lastName": "Kalabis"
-      },
       {
         "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
         "number": 61,
@@ -3638,10 +3632,10 @@
         "lastName": "Pražan"
       },
       {
-        "teamId": "E70C43E0-264E-11EF-BE38-052B0AF887CA",
+        "teamId": "1004F911-326D-4952-8D08-B07517442A86",
         "number": 9,
-        "firstName": "Vojtěch",
-        "lastName": "Chloupek"
+        "firstName": "Marek",
+        "lastName": "Blaževič"
       }
     ]
   },

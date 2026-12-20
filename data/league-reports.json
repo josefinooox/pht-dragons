@@ -6632,7 +6632,7 @@
   },
   "F62A777F-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797797453477,
+    "checkedAt": 1797807387149,
     "complete": true,
     "goals": [
       {
@@ -28792,6 +28792,372 @@
       }
     ]
   },
+  "F630B905-98CA-11F1-8BDF-EF2495D048F3": {
+    "version": 1,
+    "checkedAt": 1797807387859,
+    "complete": true,
+    "goals": [
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "scorer": {
+          "playerId": "74D08790-9C86-11F1-B898-4F4CF410ADD2",
+          "name": "Jan Anýž",
+          "number": 49
+        },
+        "assists": [
+          {
+            "playerId": "548CD64C-8151-474E-9538-12D6D30D7BAF",
+            "name": "Josef Odehnal",
+            "number": 21
+          },
+          {
+            "playerId": "B021A2A0-BB1F-11F0-884D-69BDC507CA9E",
+            "name": "Marek Voborník",
+            "number": 50
+          }
+        ]
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "scorer": {
+          "playerId": "B0F8BF56-D883-4826-A732-6CB0A8FC2131",
+          "name": "Ondřej Hrabánek",
+          "number": 88
+        },
+        "assists": [
+          {
+            "playerId": "165B9433-E2A6-4CDC-AB62-0DE8423E12D9",
+            "name": "Petr Urban",
+            "number": 10
+          }
+        ]
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "scorer": {
+          "playerId": "A087D9A1-8C88-425A-9C06-B7B2008B1EAE",
+          "name": "Tomáš Prokop",
+          "number": 7
+        },
+        "assists": [
+          {
+            "playerId": "760F9CB0-DB4F-11F1-9B56-C9AA39878227",
+            "name": "Martin Veselý",
+            "number": 11
+          },
+          {
+            "playerId": "FE9C6F80-9A33-11F0-B77C-85F142D697E8",
+            "name": "Bedřich Horčík",
+            "number": 68
+          }
+        ]
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "scorer": {
+          "playerId": "B021A2A0-BB1F-11F0-884D-69BDC507CA9E",
+          "name": "Marek Voborník",
+          "number": 50
+        },
+        "assists": [
+          {
+            "playerId": "74D08790-9C86-11F1-B898-4F4CF410ADD2",
+            "name": "Jan Anýž",
+            "number": 49
+          }
+        ]
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "scorer": {
+          "playerId": "059F30E8-6B93-4F0A-8E48-2807A0B0E0B2",
+          "name": "Petr Volek",
+          "number": 88
+        },
+        "assists": []
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "scorer": {
+          "playerId": "B5ED12F0-647C-11EF-8A7F-3B932AF99033",
+          "name": "Martin Branda",
+          "number": 69
+        },
+        "assists": [
+          {
+            "playerId": "FE9C6F80-9A33-11F0-B77C-85F142D697E8",
+            "name": "Bedřich Horčík",
+            "number": 68
+          }
+        ]
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "scorer": {
+          "playerId": "8B0DED13-BB86-413E-828E-047275D7DEA1",
+          "name": "Michal Šíp",
+          "number": 44
+        },
+        "assists": [
+          {
+            "playerId": "FE9C6F80-9A33-11F0-B77C-85F142D697E8",
+            "name": "Bedřich Horčík",
+            "number": 68
+          }
+        ]
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "scorer": {
+          "playerId": "DDF95BA3-DDCA-4AED-9149-A4A56023AF61",
+          "name": "Jiří Mareš",
+          "number": 66
+        },
+        "assists": []
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "scorer": {
+          "playerId": "A087D9A1-8C88-425A-9C06-B7B2008B1EAE",
+          "name": "Tomáš Prokop",
+          "number": 7
+        },
+        "assists": [
+          {
+            "playerId": "43DF3578-EF2D-45C2-97DF-FE69C62EBAB8",
+            "name": "Jiří Hnátek",
+            "number": 41
+          }
+        ]
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "scorer": {
+          "playerId": "B0F8BF56-D883-4826-A732-6CB0A8FC2131",
+          "name": "Ondřej Hrabánek",
+          "number": 88
+        },
+        "assists": [
+          {
+            "playerId": "A3382630-A34D-11EF-BB74-45B4A33ABF28",
+            "name": "Michal Křenek",
+            "number": 9
+          },
+          {
+            "playerId": "165B9433-E2A6-4CDC-AB62-0DE8423E12D9",
+            "name": "Petr Urban",
+            "number": 10
+          }
+        ]
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "scorer": {
+          "playerId": "B021A2A0-BB1F-11F0-884D-69BDC507CA9E",
+          "name": "Marek Voborník",
+          "number": 50
+        },
+        "assists": [
+          {
+            "playerId": "74D08790-9C86-11F1-B898-4F4CF410ADD2",
+            "name": "Jan Anýž",
+            "number": 49
+          }
+        ]
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "scorer": {
+          "playerId": "FE9C6F80-9A33-11F0-B77C-85F142D697E8",
+          "name": "Bedřich Horčík",
+          "number": 68
+        },
+        "assists": [
+          {
+            "playerId": "8B0DED13-BB86-413E-828E-047275D7DEA1",
+            "name": "Michal Šíp",
+            "number": 44
+          }
+        ]
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "scorer": {
+          "playerId": "B0F8BF56-D883-4826-A732-6CB0A8FC2131",
+          "name": "Ondřej Hrabánek",
+          "number": 88
+        },
+        "assists": [
+          {
+            "playerId": "B5ED12F0-647C-11EF-8A7F-3B932AF99033",
+            "name": "Martin Branda",
+            "number": 69
+          },
+          {
+            "playerId": "165B9433-E2A6-4CDC-AB62-0DE8423E12D9",
+            "name": "Petr Urban",
+            "number": 10
+          }
+        ]
+      }
+    ],
+    "lineup": [
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "B021A2A0-BB1F-11F0-884D-69BDC507CA9E",
+        "name": "Marek Voborník",
+        "number": 50,
+        "position": "Ú"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "9E5E5D04-CA23-41C1-BAF9-D9F50FFC1F7A",
+        "name": "Radek Holub",
+        "number": 2,
+        "position": "G"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "74D08790-9C86-11F1-B898-4F4CF410ADD2",
+        "name": "Jan Anýž",
+        "number": 49,
+        "position": "Ú"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "548CD64C-8151-474E-9538-12D6D30D7BAF",
+        "name": "Josef Odehnal",
+        "number": 21,
+        "position": "Ú"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "059F30E8-6B93-4F0A-8E48-2807A0B0E0B2",
+        "name": "Petr Volek",
+        "number": 88,
+        "position": "Ú"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "3A2A7741-B34E-4B92-8230-89D925CAAF22",
+        "name": "Ondřej Hausl",
+        "number": 16,
+        "position": "Ú"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "18A18440-A6F6-11F1-9A8E-FB6CC8E9C72D",
+        "name": "Daniel Chocholouš",
+        "number": 13,
+        "position": "O"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "7D67901F-B221-4338-8529-5ACBFFFD8507",
+        "name": "Jiří Veverka",
+        "number": 91,
+        "position": "O"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "952C26FF-071E-4662-BEF8-2E827101B148",
+        "name": "Miroslav Kuřina",
+        "number": 71,
+        "position": "O"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "F860C25B-566D-4F93-A13F-6E2FD4D06F8E",
+        "name": "Luděk Stašek",
+        "number": 3,
+        "position": "Ú"
+      },
+      {
+        "teamId": "BD6D1D09-9BE7-4D43-AA42-DA729E10FF8F",
+        "playerId": "DDF95BA3-DDCA-4AED-9149-A4A56023AF61",
+        "name": "Jiří Mareš",
+        "number": 66,
+        "position": "O"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "A3382630-A34D-11EF-BB74-45B4A33ABF28",
+        "name": "Michal Křenek",
+        "number": 9,
+        "position": "O"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "D4B020B9-ED6E-40C9-862D-FC5A3289C1D4",
+        "name": "Michal Povolný",
+        "number": 33,
+        "position": "G"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "760F9CB0-DB4F-11F1-9B56-C9AA39878227",
+        "name": "Martin Veselý",
+        "number": 11,
+        "position": "Ú"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "8B0DED13-BB86-413E-828E-047275D7DEA1",
+        "name": "Michal Šíp",
+        "number": 44,
+        "position": "Ú"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "43DF3578-EF2D-45C2-97DF-FE69C62EBAB8",
+        "name": "Jiří Hnátek",
+        "number": 41,
+        "position": "O"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "B5ED12F0-647C-11EF-8A7F-3B932AF99033",
+        "name": "Martin Branda",
+        "number": 69,
+        "position": "Ú"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "FE9C6F80-9A33-11F0-B77C-85F142D697E8",
+        "name": "Bedřich Horčík",
+        "number": 68,
+        "position": "Ú"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "165B9433-E2A6-4CDC-AB62-0DE8423E12D9",
+        "name": "Petr Urban",
+        "number": 10,
+        "position": "O"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "A087D9A1-8C88-425A-9C06-B7B2008B1EAE",
+        "name": "Tomáš Prokop",
+        "number": 7,
+        "position": "O"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "59897624-1387-4401-8289-3FDDD089FBA7",
+        "name": "Jiří Psota",
+        "number": 23,
+        "position": "Ú"
+      },
+      {
+        "teamId": "5774291A-3411-4FBE-907F-F0F4EA43821D",
+        "playerId": "B0F8BF56-D883-4826-A732-6CB0A8FC2131",
+        "name": "Ondřej Hrabánek",
+        "number": 88,
+        "position": "O"
+      }
+    ]
+  },
   "F630B908-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
     "checkedAt": 1796781481843,
@@ -31492,7 +31858,7 @@
   },
   "F631A366-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797797453884,
+    "checkedAt": 1797807387502,
     "complete": true,
     "goals": [
       {
