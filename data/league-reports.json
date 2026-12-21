@@ -6632,7 +6632,7 @@
   },
   "F62A777F-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797840037897,
+    "checkedAt": 1797876024672,
     "complete": true,
     "goals": [
       {
@@ -6962,20 +6962,15 @@
       {
         "teamId": "0CACFC00-6966-11F1-901E-A1A35E19FF53",
         "scorer": {
-          "playerId": "593B6320-C9E6-11EF-AA1C-89A5943C73FC",
-          "name": "David Nidl",
-          "number": 96
+          "playerId": "4C2D91C4-15D2-4031-B82F-33DAE2EBA360",
+          "name": "Petr Hruška",
+          "number": 19
         },
         "assists": [
           {
             "playerId": "179383B0-B0D9-11EF-9E87-CF0FE1D2C6B2",
             "name": "Jakub Židoň",
             "number": 91
-          },
-          {
-            "playerId": "4C2D91C4-15D2-4031-B82F-33DAE2EBA360",
-            "name": "Petr Hruška",
-            "number": 19
           }
         ]
       },
@@ -28794,7 +28789,7 @@
   },
   "F630B905-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797840038542,
+    "checkedAt": 1797876025401,
     "complete": true,
     "goals": [
       {
@@ -31858,7 +31853,7 @@
   },
   "F631A366-98CA-11F1-8BDF-EF2495D048F3": {
     "version": 1,
-    "checkedAt": 1797840038222,
+    "checkedAt": 1797876025064,
     "complete": true,
     "goals": [
       {
