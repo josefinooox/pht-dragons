@@ -36,6 +36,18 @@
       "Na střely jsme prohráli 13:42, ve vhazování to bylo vyrovnané, 15:16 pro soupeře. Trestné minuty měly oba týmy stejně, 1:45. Za nás byl hvězdou zápasu vyhlášen Josef Zimanzl. Příště to chceme otočit."
     ]
   },
+  "F62C2523-98CA-11F1-8BDF-EF2495D048F3": {
+    "key": "b7ef78d44b9f5b98",
+    "model": "claude-code",
+    "generatedAt": "2026-12-21T06:10:20.760Z",
+    "summary": "S HC Taste jsme si v neděli 20. prosince poradili 12:4 a zápas byl rozhodnutý už po první třetině. Tomáš Pražan zaznamenal tři góly a dvě asistence a byl vyhlášen nejlepším hráčem zápasu.",
+    "narrative": [
+      "V neděli jsme na ICEARENĚ Kateřinky hráli doma proti HC Taste a začátek byl okamžitě náš. David Štros otevřel skóre ve 3. minutě, jenže soupeř odpověděl za jedenáct sekund: Josef Kalabis po asistencích Martina Sawického a Marka Doseděla srovnal na 1:1.",
+      "Pak už se hrálo hlavně jedním směrem. Martin Znamenáček nás poslal do vedení, dva góly přidal Tomáš Pražan a po první třetině jsme vedli 4:1. Druhá třetina byla ještě divočejší: skóre jsme natáhli na 9:2. Jakub Vožeh a Michal Lázňovský skórovali během čtrnácti sekund, Lázňovský přidal druhý gól a Pražan dovršil svůj hattrick. Za soupeře mezitím snížil Marek Blaževič.",
+      "Ve třetí třetině už šlo hlavně o to, kdo přidá další. HC Taste se dvakrát dostal na rozdíl šesti gólů, nejdřív díky Martinu Zvoníčkovi a poté Blaževičovi, který dal druhý gól v zápase. My jsme ale odpověděli góly Vožeha, Martina Vrbky a Lázňovského, který tak také uzavřel hattrick, a bylo to 12:4.",
+      "Čísla sedí k výsledku: na branku jsme vystřelili 58krát, soupeř 21krát. V zápase nebyl jediný trest, vhazování skončilo 26:26. Nejlepším hráčem za nás byl vyhlášen Pražan se třemi góly a dvěma asistencemi. Šest bodů si připsal i Znamenáček (dva góly, čtyři asistence) a pět Vrbka (gól a čtyři asistence). Za soupeře byl vyhlášen Blaževič, který dal dva góly."
+    ]
+  },
   "F62C9A51-98CA-11F1-8BDF-EF2495D048F3": {
     "key": "2f5e15ab7fafd904",
     "model": "claude-code",
@@ -303,14 +315,14 @@
     ]
   },
   "round:2026-12-14": {
-    "key": "fcfc444328d04349",
+    "key": "c025cae84a52bcb1",
     "model": "claude-code",
-    "generatedAt": "2026-12-17T05:10:09.333Z",
-    "summary": "Týden patřil nám: v Měchenicích jsme vyhráli 7:1, což byla nejvyšší výhra celé skupiny, a posunuli jsme se ze 7. na 5. místo. Největší překvapení udělal HC Scorpions Praha, který v Winter Foxes vyhrál 6:5.",
+    "generatedAt": "2026-12-21T06:10:20.760Z",
+    "summary": "Týden 14.–20. prosince byl pro nás vydařený: dvakrát jsme vyhráli, 7:1 s Měchenice Caesars a 12:4 s HC Taste, a posunuli jsme se ze 7. na 4. místo. Golden Bears mezitím rozdali Měchenicím 22:1.",
     "narrative": [
-      "Zatím se v týdnu 14.–20. prosince odehrálo šest zápasů a padlo v nich 45 gólů. My jsme vyrazili k poslednímu týmu tabulky, Měchenice Caesars, a vyhráli jsme 7:1. Nejvyšší výhra týdne se tak zapsala nám.",
-      "Nejvíc gólů se střílelo v zápasech Alligators – Gladiators a Winter Foxes – Scorpions, oba skončily o gól a v obou padlo 11 branek. Gladiators vyhráli 6:5 a Scorpions to ve Winter Foxes otočili na 6:5 ve svůj prospěch. Pro Scorpions to bylo překvapení, protože do týdne šli z 15. místa a porazili šestý tým tabulky. Posunuli se na 11. příčku. Ducks Stars porazili Prague Wolves B 3:2 a Gaston Seals doma zvládli Rekreanty 3:1. Pigeons B a Strašáci se rozešli smírně 3:3.",
-      "V tabulce se nejvíc posunuli Scorpions ze 15. na 11. místo, my ze 7. na 5. a Alligators naopak spadli z 11. na 13. místo. Vepředu se nic nezměnilo: Golden Bears vedou s 32 body po 17 zápasech. My máme 20 bodů po 15 zápasech a jsme pátí z 17 týmů."
+      "V lize padlo 102 gólů a nejvíc jich mělo na svědomí utkání Golden Bears s Měchenice Caesars, které skončilo 22:1. Golden Bears zůstávají lídrem s 34 body z 18 zápasů. Měchenice nemají na růžích ustláno, ve stejném týdnu prohrály i s námi.",
+      "Překvapení byla dvě. HC Scorpions Praha, tehdy patnáctý, porazili šestý tým Winter Foxes 6:5 a v tabulce poskočili z 15. na 11. místo. Projektový ústav jako desátý vyhrál 8:5 na hřišti čtvrtého HC Raptors, kteří se kvůli tomu propadli na šesté místo.",
+      "My jsme týden otevřeli v úterý výhrou 7:1 v Měchenicích a v neděli doma přidali 12:4 s HC Taste. Z 15 odehraných zápasů máme 22 bodů a z 7. místa jsme se dostali na 4. z 17 týmů. Povedený týden."
     ]
   }
 }
